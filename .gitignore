@@ -1,29 +1,37 @@
-# Databases
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+.env
+.env.*
 
-
-backup.db-wal
-backup.db-shm
+# Local application data (may contain employee/payroll PII)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
 *.bak
 *.pre_pull.bak
 *.pre_sync_backup
 *.corrupted*
 
-# Sync metadata
+# Local configuration and credentials
 sync_meta.json
 server_config.json
 server_token.json
+*.local.json
 
-# Generated PDFs
+# Generated exports and reports
 SalarySlip_*.pdf
-
-# Sample data with real info
+Worker_Details.csv
 employee.xlsx
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs
 *.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
